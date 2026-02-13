@@ -1,0 +1,42 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/C:/Users/Marcos/.gradle/wrapper/dists/gradle-8.13-bin/5xuhj0ry160q40clulazy9h7d/gradle-8.13/lib/native-platform-0.22-milestone-28.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Initialized native services in: C:\Users\Marcos\.gradle\native
+Initialized jansi services in: C:\Users\Marcos\.gradle\native
+Found daemon DaemonInfo{pid=6056, address=[3f861d4a-e081-44cd-8b55-b4c365bf520f port:57450, addresses:[/127.0.0.1]], state=Idle, lastBusy=1768526161325, context=DefaultDaemonContext[uid=f92c291a-eaf5-4f50-a20a-f71ad92b5b91,javaHome=C:\Users\Marcos\AppData\Local\Programs\Android Studio\jbr,javaVersion=21,javaVendor=JetBrains s.r.o.,daemonRegistryDir=C:\Users\Marcos\.gradle\daemon,pid=6056,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-Xmx2048m,-Dfile.encoding=UTF-8,-Duser.country=BR,-Duser.language=pt,-Duser.variant]} however its context does not match the desired criteria.
+JVM is incompatible.
+Wanted: DaemonRequestContext{jvmCriteria=C:\java\jdk-25\jdk-25.0.1 (no JDK specified, using current Java home), daemonOpts=[-Xmx2048m, -Dfile.encoding=UTF-8, -Duser.country=BR, -Duser.language=pt, -Duser.variant], applyInstrumentationAgent=true, nativeServicesMode=ENABLED, priority=NORMAL}
+Actual: DefaultDaemonContext[uid=f92c291a-eaf5-4f50-a20a-f71ad92b5b91,javaHome=C:\Users\Marcos\AppData\Local\Programs\Android Studio\jbr,javaVersion=21,javaVendor=JetBrains s.r.o.,daemonRegistryDir=C:\Users\Marcos\.gradle\daemon,pid=6056,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-Xmx2048m,-Dfile.encoding=UTF-8,-Duser.country=BR,-Duser.language=pt,-Duser.variant]
+
+  Looking for a different daemon...
+Found daemon DaemonInfo{pid=19600, address=[8203ac7d-4099-40f7-8a23-008c0dee7f39 port:55171, addresses:[/127.0.0.1]], state=Idle, lastBusy=1770919561664, context=DefaultDaemonContext[uid=9dc30acd-4bcc-489d-a8bf-f54192283ecc,javaHome=C:\Users\Marcos\.antigravity\extensions\redhat.java-1.12.0-win32-x64\jre\17.0.4.1-win32-x86_64,javaVersion=17,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\Marcos\.gradle\daemon,pid=19600,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-Xmx2048m,-Dfile.encoding=UTF-8,-Duser.country=BR,-Duser.language=pt,-Duser.variant]} however its context does not match the desired criteria.
+JVM is incompatible.
+Wanted: DaemonRequestContext{jvmCriteria=C:\java\jdk-25\jdk-25.0.1 (no JDK specified, using current Java home), daemonOpts=[-Xmx2048m, -Dfile.encoding=UTF-8, -Duser.country=BR, -Duser.language=pt, -Duser.variant], applyInstrumentationAgent=true, nativeServicesMode=ENABLED, priority=NORMAL}
+Actual: DefaultDaemonContext[uid=9dc30acd-4bcc-489d-a8bf-f54192283ecc,javaHome=C:\Users\Marcos\.antigravity\extensions\redhat.java-1.12.0-win32-x64\jre\17.0.4.1-win32-x86_64,javaVersion=17,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\Marcos\.gradle\daemon,pid=19600,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-Xmx2048m,-Dfile.encoding=UTF-8,-Duser.country=BR,-Duser.language=pt,-Duser.variant]
+
+  Looking for a different daemon...
+The client will now receive all logging from the daemon (pid: 15564). The daemon log file: C:\Users\Marcos\.gradle\daemon\8.13\daemon-15564.out.log
+Starting 4th build in daemon [uptime: 2 mins 24.951 secs, performance: 99%, GC rate: 0.00/s, heap usage: 0% of 2 GiB]
+Using 12 worker leases.
+Now considering [C:\Users\Marcos\Projetos\Fiscal] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Caching disabled for Kotlin DSL script compilation (Settings/TopLevel/stage1) because:
+  Build cache is disabled
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+25.0.1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 893ms
+Watched directory hierarchies: []
